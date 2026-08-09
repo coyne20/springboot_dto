@@ -1,0 +1,106 @@
+2026-06-08 15:53:11 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-06-08 15:53:11 [main] INFO  com.dto.SpringbootDtoApplication - Starting SpringbootDtoApplication using Java 17.0.15 with PID 7524 (D:\github_repository\intellij_workspace\springboot_dto\target\classes started by Anoop in D:\github_repository\intellij_workspace\springboot_dto)
+2026-06-08 15:53:11 [main] DEBUG com.dto.SpringbootDtoApplication - Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-06-08 15:53:11 [main] INFO  com.dto.SpringbootDtoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-08 15:53:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-08 15:53:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interface.
+2026-06-08 15:53:12 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-08 15:53:12 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-08 15:53:12 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-08 15:53:12 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-06-08 15:53:12 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-08 15:53:12 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1306 ms
+2026-06-08 15:53:12 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-08 15:53:12 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-06-08 15:53:12 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-06-08 15:53:13 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-08 15:53:13 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-08 15:53:13 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@b0d3e7
+2026-06-08 15:53:13 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-08 15:53:13 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-08 15:53:13 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.7
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-08 15:53:14 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-08 15:53:14 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-08 15:53:14 [main] INFO  com.dto.controller.UserController - *** UserController constructor initialized with UserService: com.dto.service.UserService@7dc963be ***
+2026-06-08 15:53:14 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-08 15:53:14 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-08 15:53:14 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-08 15:53:14 [main] INFO  com.dto.SpringbootDtoApplication - Started SpringbootDtoApplication in 4.059 seconds (process running for 4.887)
+2026-06-08 15:54:19 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-08 15:54:20 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-08 15:54:20 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-08 15:54:20 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-08 15:54:20 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-08 16:03:47 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-06-08 16:03:47 [main] INFO  com.dto.SpringbootDtoApplication - Starting SpringbootDtoApplication using Java 17.0.15 with PID 6772 (D:\github_repository\intellij_workspace\springboot_dto\target\classes started by Anoop in D:\github_repository\intellij_workspace\springboot_dto)
+2026-06-08 16:03:47 [main] DEBUG com.dto.SpringbootDtoApplication - Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-06-08 16:03:47 [main] INFO  com.dto.SpringbootDtoApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-08 16:03:48 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-08 16:03:48 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 67 ms. Found 1 JPA repository interface.
+2026-06-08 16:03:49 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-08 16:03:49 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-08 16:03:49 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-08 16:03:49 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-06-08 16:03:49 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-08 16:03:49 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2073 ms
+2026-06-08 16:03:49 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-08 16:03:49 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-06-08 16:03:49 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-06-08 16:03:50 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-08 16:03:50 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-08 16:03:50 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@44492c06
+2026-06-08 16:03:50 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-08 16:03:50 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-08 16:03:50 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.7
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-08 16:03:51 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-08 16:03:51 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-08 16:03:52 [main] INFO  com.dto.controller.UserController - *** UserController constructor initialized with UserService: com.dto.service.UserService@d7c00de ***
+2026-06-08 16:03:52 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-08 16:03:52 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-08 16:03:52 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-08 16:03:52 [main] INFO  com.dto.SpringbootDtoApplication - Started SpringbootDtoApplication in 6.146 seconds (process running for 7.411)
+2026-06-08 16:04:19 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-08 16:04:19 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-08 16:04:19 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-08 16:04:19 [http-nio-8080-exec-1] INFO  com.dto.controller.UserController - *** UserController create user invoked ***
+2026-06-08 16:04:19 [http-nio-8080-exec-1] INFO  com.dto.service.UserService - *** UserService::createUser ***
+2026-06-08 16:04:20 [http-nio-8080-exec-1] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toEntity ***
+2026-06-08 16:04:20 [http-nio-8080-exec-1] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:04:29 [http-nio-8080-exec-3] INFO  com.dto.controller.UserController - *** UserController getUserById invoked by id: 4 ***
+2026-06-08 16:04:29 [http-nio-8080-exec-3] INFO  com.dto.service.UserService - *** UserService::getUserById ***
+2026-06-08 16:04:29 [http-nio-8080-exec-3] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:04:36 [http-nio-8080-exec-4] INFO  com.dto.controller.UserController - *** UserController getAllUsers invoked ***
+2026-06-08 16:04:36 [http-nio-8080-exec-4] INFO  com.dto.service.UserService - *** UserService::getAllUsers ***
+2026-06-08 16:04:36 [http-nio-8080-exec-4] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:04:36 [http-nio-8080-exec-4] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:04:36 [http-nio-8080-exec-4] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:05:25 [http-nio-8080-exec-5] INFO  com.dto.controller.UserController - *** UserController updateUser invoked by id: 2 ***
+2026-06-08 16:05:25 [http-nio-8080-exec-5] INFO  com.dto.service.UserService - *** UserService::updateUser ***
+2026-06-08 16:05:25 [http-nio-8080-exec-5] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:05:34 [http-nio-8080-exec-6] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'PUT' is not supported]
+2026-06-08 16:05:39 [http-nio-8080-exec-7] INFO  com.dto.controller.UserController - *** UserController getAllUsers invoked ***
+2026-06-08 16:05:39 [http-nio-8080-exec-7] INFO  com.dto.service.UserService - *** UserService::getAllUsers ***
+2026-06-08 16:05:39 [http-nio-8080-exec-7] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:05:39 [http-nio-8080-exec-7] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:05:39 [http-nio-8080-exec-7] INFO  com.dto.mapper.UserMapper - *** UserMapper -> toResponseDTO ***
+2026-06-08 16:06:00 [http-nio-8080-exec-8] INFO  com.dto.controller.UserController - *** UserController deleteUser invoked by id: 3 ***
+2026-06-08 16:06:00 [http-nio-8080-exec-8] INFO  com.dto.service.UserService - *** UserService::deleteUser ***
+2026-06-08 16:19:54 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-08 16:19:54 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-08 16:19:54 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-08 16:19:54 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-08 16:19:54 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
